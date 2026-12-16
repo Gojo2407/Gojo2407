@@ -36,8 +36,8 @@
 <table>
   <tr>
     <td width="33%" valign="top">
-      <img src="assets/projet-music-tracker.svg" width="100%" alt="Music Tracker">
-      <h3>Music Tracker</h3>
+      <a href="https://github.com/Gojo2407/musictransfer"><img src="assets/projet-music-tracker.svg" width="100%" alt="Music Tracker"></a>
+      <h3><a href="https://github.com/Gojo2407/musictransfer">Music Tracker</a></h3>
       <sub><b>Terminé</b> · Développement</sub>
       <p>Synchronisation automatique d'une playlist Apple Music vers Spotify, en miroir exact. Une tâche GitHub Actions vérifie la playlist toutes les 10 minutes ; les morceaux sont retrouvés par code ISRC, sinon par titre, artiste et durée.</p>
       <sub>TypeScript / API Spotify / Redis / GitHub Actions / Vercel</sub>
